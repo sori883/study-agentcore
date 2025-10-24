@@ -22,11 +22,6 @@ uv add bedrock-agentcore strands-agents bedrock-agentcore-starter-toolkit
 uv sync
 ```
 
-## 仮想環境のアクティベーション
-```
-. .venv/bin/activate
-```
-
 ## ローカルで実行
 ```
 uv run agent.py
@@ -47,7 +42,7 @@ export AWS_DEFAULT_PROFILE=your_profile_name
 ## デプロイ
 ### エージェント設定
 ```
-agentcore configure -e agent.py -r ap-northeast-1
+uv run agentcore configure -e agent.py -r ap-northeast-1
 
 # 実行後色々出てくるけど、全部デフォルト値
 ```
@@ -57,12 +52,12 @@ agentcore configure -e agent.py -r ap-northeast-1
 
 ### デプロイ
 ```
-agentcore launch
+uv run agentcore launch
 ```
 
 ## クリーンアップ
 ```
-agentcore destroy
+uv run agentcore destroy
 ```
 
 
